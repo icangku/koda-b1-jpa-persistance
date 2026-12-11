@@ -1,0 +1,40 @@
+@baseUrl = http://localhost:9099
+
+### Get Ticket All
+GET {{baseUrl}}/api/v1/tickets?size=5
+Accept: application/json
+
+### Get Ticket By Code
+GET {{baseUrl}}/api/v1/tickets/find/6
+Accept: application/json
+
+### POST Ticket
+POST {{baseUrl}}/api/v1/tickets
+Accept: application/json
+Content-Type: application/json
+
+{
+    "name": "Berbagi Tips Berpasangan 10",
+    "price": 20000,
+    "stock": 121
+}
+
+### PUT Ticket
+PUT {{baseUrl}}/api/v1/tickets/6
+Accept: application/json
+Content-Type: application/json
+
+{
+    "name": "Berbagi Tips Berpasangan 6 update",
+    "price": 450000,
+    "stock": 12
+}
+
+### DELETE Ticket
+DELETE {{baseUrl}}/api/v1/tickets/6
+Accept: application/json
+Content-Type: application/json
+
+### Check Export Feature
+GET {{baseUrl}}/api/v1/products/export/status
+Accept: application/json
