@@ -5,7 +5,7 @@ GET {{baseUrl}}/api/v1/tickets?size=5
 Accept: application/json
 
 ### Get Ticket By Code
-GET {{baseUrl}}/api/v1/tickets/find/6
+GET {{baseUrl}}/api/v1/tickets/find/2
 Accept: application/json
 
 ### POST Ticket
@@ -14,9 +14,10 @@ Accept: application/json
 Content-Type: application/json
 
 {
-    "name": "Berbagi Tips Berpasangan 10",
-    "price": 20000,
-    "stock": 121
+    "name": "Menjadi Pemimpin Hebat",
+    "price": 30000,
+    "stock": 121,
+    "categoryId" : 2
 }
 
 ### PUT Ticket
@@ -38,3 +39,17 @@ Content-Type: application/json
 ### Check Export Feature
 GET {{baseUrl}}/api/v1/products/export/status
 Accept: application/json
+
+### PUT Ticket
+PUT {{baseUrl}}/api/v1/tickets/1/category
+Accept: application/json
+Content-Type: application/json
+
+{
+    "categoryId":2
+}
+
+### GET Ticket
+GET {{baseUrl}}/api/v1/tickets/1/category
+Accept: application/json
+Content-Type: application/json

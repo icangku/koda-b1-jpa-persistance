@@ -48,6 +48,11 @@ public class GlobalExceptionHandler {
     return problem(HttpStatus.NOT_FOUND, e.getMessage());
   }
 
+  @ExceptionHandler(CategoryNotFoundException.class)
+  public ResponseEntity<ProblemDetail> handleCategoryNotFound(CategoryNotFoundException e) {
+    return problem(HttpStatus.NOT_FOUND, e.getMessage());
+  }
+
   // INVALID Ticket REQUEST
   @ExceptionHandler(InvalidTicketRequestException.class)
   public ResponseEntity<ProblemDetail> handleInvalidRequest(InvalidTicketRequestException e) {

@@ -19,7 +19,7 @@ logging:
   level:
     root: WARN
 server:
-  port: 0
+  port: 9099
   shutdown: graceful
 management:
   endpoints:
